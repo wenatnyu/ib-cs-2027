@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.pptx
+*.zip
+**/*textbook*
+**/IB-Case-Study-*.pdf
+**/*marking*
+/offline/
+/papers/
+/preview/
+.env*
