@@ -1,9 +1,9 @@
-# Computer science · 2027
+# IB Computer Science · 2027
 
-Independent study materials for students following the IB Diploma Programme computer science course. This site is independent of the International Baccalaureate Organization.
+[Open the classroom](https://ib-cs-2027-classroom.igcs0478-private-analytics.workers.dev/)
 
-Use the course overview to browse eight chapters. Each lesson links to slides, questions with worked answers, and homework. The assessment pages include original practice and planning tools.
+Sign in with the class password shared by your teacher. The original course link on GitHub Pages also works. It forwards lesson bookmarks to the classroom.
 
-The reading and past-paper tools accept a PDF you already have permission to use. Files open in the browser tab and are not sent to this website. The IA checklist saves selections in your browser.
+The current GitHub Pages branch contains only the entry page. Course files are served separately after sign-in. Do not post class passwords, student information or teaching materials in this repository.
 
-For the teaching hours and assessment model, see the [IB course overview](https://www.ibo.org/university-admission/latest-curriculum-updates/computer-science-updates/). Page references follow P. Baumgarten, I. Ganea and C. Turland, *Computer Science for the IB Diploma* (Hachette Learning, 2025). For the annual case study and examination papers, use copies provided by your school.
+This site is independent of the International Baccalaureate Organization.
