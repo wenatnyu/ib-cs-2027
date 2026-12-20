@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="415" viewBox="0 0 660 415" role="img" aria-labelledby="title desc">
+<title id="title">Fully connected neural network</title>
+<desc id="desc">Each of three inputs connects to all four hidden units. Each hidden unit connects to both outputs. There are 12 plus 8 weighted connections, excluding biases.</desc>
+<defs>
+  <marker id="tip" viewBox="0 0 10 8" refX="10" refY="4" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="8" orient="auto">
+    <path d="M0 0 10 4 0 8Z" fill="#08634f"/>
+  </marker>
+  <style>
+    text {text-anchor:middle; fill:#142f2a; font:600 21px Arial,sans-serif}
+    .math {font:italic 29px Georgia,serif}
+    .sum {font:34px Georgia,serif}
+    .heavy {fill:#08634f}
+    .symbol {fill:#fff}
+    .wire {fill:none;stroke:#08634f;stroke-width:2.4;marker-end:url(#tip)}
+    .network .wire {stroke:#6a998d;stroke-width:1.9}
+    .node {stroke:#08634f;stroke-width:2.3;fill:#fff}
+    .hidden {fill:#e8f5ee}
+    .result {font:600 23px Arial,sans-serif;fill:#08634f}
+  </style>
+</defs>
+<rect width="660" height="415" fill="white"/>
+<text x="83" y="33" class="">3 inputs</text>
+<text x="330" y="33" class="">4 hidden units</text>
+<text x="577" y="33" class="">2 outputs</text>
+<g class="network">
+<path class="wire" d="M108.71 118.15 L302.31 89.15"/>
+<path class="wire" d="M108.71 125.85 L302.31 154.85"/>
+<path class="wire" d="M106.72 132.66 L304.46 221.52"/>
+<path class="wire" d="M103.81 137.59 L307.59 290.21"/>
+<path class="wire" d="M106.72 185.34 L304.46 96.48"/>
+<path class="wire" d="M108.71 192.15 L302.31 163.15"/>
+<path class="wire" d="M108.71 199.85 L302.31 228.85"/>
+<path class="wire" d="M106.72 206.66 L304.46 295.52"/>
+<path class="wire" d="M103.81 254.41 L307.59 101.79"/>
+<path class="wire" d="M106.72 259.34 L304.46 170.48"/>
+<path class="wire" d="M108.71 266.15 L302.31 237.15"/>
+<path class="wire" d="M108.71 273.85 L302.31 302.85"/>
+<path class="wire" d="M354.91 92.46 L550.18 150.96"/>
+<path class="wire" d="M352.30 98.36 L552.98 218.61"/>
+<path class="wire" d="M356.00 159.00 L549.00 159.00"/>
+<path class="wire" d="M354.91 166.46 L550.18 224.96"/>
+<path class="wire" d="M354.91 225.54 L550.18 167.04"/>
+<path class="wire" d="M356.00 233.00 L549.00 233.00"/>
+<path class="wire" d="M352.30 293.64 L552.98 173.39"/>
+<path class="wire" d="M354.91 299.54 L550.18 241.04"/>
+</g>
+<circle cx="83" cy="122" r="25" class="node"/><text x="83" y="130" class="math">x<tspan font-size="18" baseline-shift="-5">1</tspan></text>
+<circle cx="83" cy="196" r="25" class="node"/><text x="83" y="204" class="math">x<tspan font-size="18" baseline-shift="-5">2</tspan></text>
+<circle cx="83" cy="270" r="25" class="node"/><text x="83" y="278" class="math">x<tspan font-size="18" baseline-shift="-5">3</tspan></text>
+<circle cx="330" cy="85" r="25" class="node hidden"/><text x="330" y="93" class="math">h<tspan font-size="18" baseline-shift="-5">1</tspan></text>
+<circle cx="330" cy="159" r="25" class="node hidden"/><text x="330" y="167" class="math">h<tspan font-size="18" baseline-shift="-5">2</tspan></text>
+<circle cx="330" cy="233" r="25" class="node hidden"/><text x="330" y="241" class="math">h<tspan font-size="18" baseline-shift="-5">3</tspan></text>
+<circle cx="330" cy="307" r="25" class="node hidden"/><text x="330" y="315" class="math">h<tspan font-size="18" baseline-shift="-5">4</tspan></text>
+<circle cx="577" cy="159" r="25" class="heavy"/><text x="577" y="167" class="math symbol">y<tspan font-size="18" baseline-shift="-5">1</tspan></text>
+<circle cx="577" cy="233" r="25" class="heavy"/><text x="577" y="241" class="math symbol">y<tspan font-size="18" baseline-shift="-5">2</tspan></text>
+<path d="M17 356H643" stroke="#d7e4df" stroke-width="1.5"/>
+<text x="330" y="395" class="result">(3 × 4) + (4 × 2) = 20 connections</text>
+</svg>
